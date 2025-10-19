@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 600px;
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+}
+
+.container .header {
+    text-align: center;
+    background-color: #1289A7;
+    color: #fff;
+    padding: 25px;
+    border-radius: 7px 7px 0 0;
+}
+
+.header h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.header input {
+    width: 85%;
+    float: left;
+    padding: 10px;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+    border-right: none;
+}
+
+.btn {
+    width: 15%;
+    padding: 10px;
+    float: left;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: all .2s ease-in;
+    position: relative;
+    border-left: none;
+    background-color: #1289A7;
+    color: #fff;
+    box-shadow: inset -2px -2px 0 #fff , inset 0px 2px 0 #fff;
+}
+
+.btn:hover {
+    background: transparent;
+    background-color: #005d75;
+}
+
+.header::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.taskList {
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+li {
+    background-color: #6ac8df;
+    font-size: 18px;
+    color: #393939;
+    padding: 10px 15px 10px 45px;
+    cursor: pointer;
+    transition: all .3s;
+    border-bottom: 1px solid rgb(138, 138, 138);
+    user-select: none;
+    position: relative;
+}
+
+li:hover {
+    background-color: #005d75;
+    color: #fff;
+}
+
+.trashbtn {
+    display: none;
+    float: right;
+    color: #fff;
+}
+ 
+li:hover .trashbtn{
+    display: inline-block;
+}
+
+ul li .trashbtn:hover i {
+    color: red;
+}
+
+.done {
+    background-color: #005d75;
+    color: #fff;
+    text-decoration: line-through;
+}
+
+li.done::before {
+    content: '';
+    position: absolute;
+    border-color: #fff;
+    border-style: solid;
+    border-width: 0 2px 2px 0;
+    left: 15px;
+    top: 0px;
+    width: 10px;
+    height: 30px;
+    transform: rotate(40deg);
+}
